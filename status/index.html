@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
-  <head><title>Server Status — JustDare | Live Infrastructure Health</title>
+  <head>
+    <meta charset="UTF-8" >
+
+    <title>Server Status — JustDare | Live Infrastructure Health</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta name="color-scheme" content="dark" >
+
     <!-- Google tag (gtag.js) -->
     <script 
       async
@@ -15,7 +22,6 @@
 
       gtag("config", "AW-18355187090");
     </script>
-    <meta charset="UTF-8" >
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" >
@@ -35,8 +41,6 @@
       href="/android-chrome-512x512.png"
     >
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
-
     <!-- Important SEO -->
     <meta name="author" content="JustDare" >
     <meta name="application-name" content="JustDare" >
@@ -46,9 +50,21 @@
     <!-- Theme Color -->
     <meta name="theme-color" content="#000000" >
 
-    <!-- Preload Brand Images -->
-    <link rel="preload" as="image" href="/assets/LOGO.png" >
-    <link rel="preload" as="image" href="/assets/dragon.webp" >
+    <!-- Preload what the first screen needs: the font and the hero still. -->
+    <link 
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/space-grotesk-latin.woff2"
+      crossorigin
+    >
+    <link 
+      rel="preload"
+      as="image"
+      href="/assets/hero-poster-1280.webp"
+      imagesrcset="/assets/hero-poster-640.webp 640w, /assets/hero-poster-1280.webp 1280w"
+      imagesizes="100vw"
+    >
 
     <!-- Manifest (PWA Support + SEO) -->
     <link rel="manifest" href="/manifest.json" >
@@ -155,10 +171,6 @@
       }
     </script>
 
-    <!-- Performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" >
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
-
     <!-- Google AdSense Verification -->
     <meta name="google-adsense-account" content="ca-pub-5491798733288748" >
 
@@ -169,13 +181,32 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5491798733288748"
       crossorigin="anonymous"
     ></script>
-    <script type="module" crossorigin src="/assets/index-P0U1GKbw.js"></script>
+    <script type="module" crossorigin src="/assets/index-FIDOIyA3.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/index-CPPIKvJG.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-D6R7RLu7.css">
-  </head>
+    <link rel="modulepreload" crossorigin href="/assets/seo-DdmgncFu.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BMoWtAQI.css">
+  <link rel="canonical" href="https://justdare.app/status">
+<meta name="description" content="Check the real-time status of JustDare's WebRTC signaling servers. Monitor uptime, version, and operational health of our live and demo infrastructure for the app that pays real money.">
+<meta name="keywords" content="JustDare server status, WebRTC server health, uptime monitor, infrastructure status, live server status, demo server status, earn real money app status">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Server Status — JustDare | Live Infrastructure Health">
+<meta property="og:description" content="Check the real-time status of JustDare's WebRTC signaling servers. Monitor uptime, version, and operational health of our live and demo infrastructure for the app that pays real money.">
+<meta property="og:url" content="https://justdare.app/status">
+<meta property="og:site_name" content="JustDare">
+<meta property="og:image" content="https://justdare.app/assets/social-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="JustDare - Real-Time Challenge App">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Server Status — JustDare | Live Infrastructure Health">
+<meta name="twitter:description" content="Check the real-time status of JustDare's WebRTC signaling servers. Monitor uptime, version, and operational health of our live and demo infrastructure for the app that pays real money.">
+<meta name="twitter:image" content="https://justdare.app/assets/social-card.jpg">
+<meta name="twitter:image:alt" content="JustDare - Real-Time Challenge App">
+<meta name="twitter:site" content="@justdare"></head>
 
-  <body> 
-
+  <body>
     <!-- SPA redirect restore: runs before React to fix the URL for direct visits -->
     <script>
       (function () {
@@ -191,43 +222,43 @@
       })();
     </script>
 
-    <div id="root"><div style="max-width:800px;margin:0 auto;padding:2rem;font-family:-apple-system,BlinkMacSystemFont,sans-serif;color:#e5e7eb">
-      <h1>Server Status — JustDare | Live Infrastructure Health</h1>
-      <p>Real-time status of JustDare WebRTC signaling servers. Check uptime, version, and operational health of live and demo infrastructure powering the blockchain dare platform.</p>
-      <p><strong>JustDare</strong> — Make Courage Pay. Download the app and start your first dare today.</p>
-    </div></div>
+    <div id="root">
+<div class="shell-page container">
+  <h1>Server Status — JustDare | Live Infrastructure Health</h1>
+  <p>Real-time status of JustDare WebRTC signaling servers. Check uptime, version, and operational health of live and demo infrastructure powering the blockchain dare platform.</p>
+  <p><strong>JustDare</strong> — Make Courage Pay. Download the app and start your first dare today.</p>
+</div></div>
 
     <!-- Noscript fallback -->
-<noscript>
-  <div style="padding: 20px; text-align: center; font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto;">
-    <img src="/assets/LOGO.png" alt="JustDare Logo" style="max-width: 200px; margin-bottom: 20px;" />
+    <noscript>
+      <div style="padding: 20px; text-align: center; font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto;">
+        <img src="/assets/app-icon-256.webp" alt="JustDare Logo" width="200" height="200" style="width: 200px; margin-bottom: 20px;" />
 
-    <h1>JustDare — Earn Real Money for Completing Challenges & Dares (2026)</h1>
+        <h1>JustDare — Earn Real Money for Completing Challenges & Dares (2026)</h1>
 
-    <p>JustDare is the app that pays you real money for completing online challenges and dares. Browse active dares, record your performance via WebRTC streaming, and get paid in cash and POL crypto rewards. No followers needed, no scams — just courage. Connect your Polygon wallet and start earning from your phone today.</p>
+        <p>JustDare is the app that pays you real money for completing online challenges and dares. Browse active dares, record your performance via WebRTC streaming, and get paid in cash and POL crypto rewards. No followers needed, no scams — just courage. Connect your Polygon wallet and start earning from your phone today.</p>
 
-    <ul style="text-align: left; display: inline-block;">
-      <li><strong>Earn real money</strong> — get paid for completing online challenges and dares</li>
-      <li><strong>Apps that pay you real money</strong> — no surveys, no scams, just do dares and earn</li>
-      <li><strong>Blockchain dare platform</strong> — transparent payouts on Polygon, smart contract escrow</li>
-      <li><strong>Side hustle app</strong> — earn extra cash and crypto from your phone</li>
-      <li><strong>Download free</strong> — available for Android, iOS, and PC</li>
-    </ul>
+        <ul style="text-align: left; display: inline-block;">
+          <li><strong>Earn real money</strong> — get paid for completing online challenges and dares</li>
+          <li><strong>Apps that pay you real money</strong> — no surveys, no scams, just do dares and earn</li>
+          <li><strong>Blockchain dare platform</strong> — transparent payouts on Polygon, smart contract escrow</li>
+          <li><strong>Side hustle app</strong> — earn extra cash and crypto from your phone</li>
+          <li><strong>Download free</strong> — available for Android, iOS, and PC</li>
+        </ul>
 
-    <p><strong>Pages:</strong></p>
-    <ul style="text-align: left; display: inline-block;">
-      <li><a href="https://justdare.app/">Home</a> — Browse dares and start earning real money</li>
-      <li><a href="https://justdare.app/how-it-works">How It Works</a> — Step-by-step tutorials to master the app</li>
-      <li><a href="https://justdare.app/blog">Blog</a> — Whitepaper, tutorials, release notes</li>
-      <li><a href="https://justdare.app/terms">Terms of Service</a></li>
-      <li><a href="https://justdare.app/privacy">Privacy Policy</a></li>
-      <li><a href="https://justdare.app/status">Server Status</a></li>
-    </ul>
+        <p><strong>Pages:</strong></p>
+        <ul style="text-align: left; display: inline-block;">
+          <li><a href="https://justdare.app/">Home</a> — Browse dares and start earning real money</li>
+          <li><a href="https://justdare.app/how-it-works">How It Works</a> — Step-by-step tutorials to master the app</li>
+          <li><a href="https://justdare.app/blog">Blog</a> — Whitepaper, tutorials, release notes</li>
+          <li><a href="https://justdare.app/terms">Terms of Service</a></li>
+          <li><a href="https://justdare.app/privacy">Privacy Policy</a></li>
+          <li><a href="https://justdare.app/status">Server Status</a></li>
+        </ul>
 
-    <p>JustDare — Make Courage Pay. Download the app and start your first dare today.</p>
-    <p><a href="https://justdare.app">https://justdare.app</a></p>
-  </div>
-</noscript>
-
+        <p>JustDare — Make Courage Pay. Download the app and start your first dare today.</p>
+        <p><a href="https://justdare.app">https://justdare.app</a></p>
+      </div>
+    </noscript>
   </body>
 </html>

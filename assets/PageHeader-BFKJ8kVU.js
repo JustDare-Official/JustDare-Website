@@ -1,0 +1,1 @@
+import{j as e}from"./index-FIDOIyA3.js";function c({eyebrow:a,title:r,lede:s}){return e.jsxs("header",{className:"page-header",children:[a&&e.jsx("p",{className:"eyebrow",children:a}),e.jsx("h1",{className:"page-header__title grad-text",children:r}),s&&e.jsx("p",{className:"lede",children:s})]})}export{c as P};
